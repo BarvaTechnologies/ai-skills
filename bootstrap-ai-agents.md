@@ -122,6 +122,7 @@ Fill in ALL sections — do not leave placeholders.
 
 ## 5. Constraints & Gotchas
 
+- **STRICT COMMIT RULE:** NEVER run `git commit` without first updating `SCRATCHPAD.md` with your latest changes. The scratchpad update and the code changes must be in the exact same commit.
 - **[Topic]:** [What not to do and why]
 - **[Topic]:** [Known footgun]
 - **[Topic]:** [Hard-won lesson]
@@ -266,13 +267,14 @@ Read AGENTS.md at the repo root before taking any action. It is the single sourc
 - Start dev: [dev command]
 
 ## Critical Rules
+- **NEVER run `git commit` without first updating `SCRATCHPAD.md` with your latest changes.** The scratchpad update and the code changes must be in the same commit.
 - [Most important constraint #1]
 - [Most important constraint #2]
 - [Most important constraint #3]
 
 ## Session Protocol
 START: read AGENTS.md → read SCRATCHPAD.md → git log -10 → [test command]
-END: [test command] → commit → write SCRATCHPAD.md entry → commit AGENTS.md + SCRATCHPAD.md
+END: [test command] → write SCRATCHPAD.md entry → git commit (all changes + scratchpad)
 ```
 
 ---
